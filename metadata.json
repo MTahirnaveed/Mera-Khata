@@ -1,0 +1,6 @@
+{
+  "name": "MeraKhata",
+  "description": "Smart Business Ledger for Pakistan & South Asia with AI Urdu Voice Parse & Financial assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
